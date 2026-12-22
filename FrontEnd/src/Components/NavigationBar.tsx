@@ -23,7 +23,7 @@ function DescktopNav():React.JSX.Element{
                 <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/">Home</Link></li>
                 <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/shop/cart">Shop</Link></li>
                 <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/collection">Collections</Link></li>
-                <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/portfolio">About</Link></li>
+                <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/about">About</Link></li>
                 <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/contact">Contact</Link></li>
               </ul>
             </div>
@@ -80,7 +80,7 @@ function MobileNav():React.JSX.Element{
                         <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/">Home</Link></li>
                         <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/shop/cart">Shop</Link></li>
                         <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/collection">Collections</Link></li>
-                        <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/portfolio">About</Link></li>
+                        <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/about">About</Link></li>
                         <li className='hover:text-chronova-gold-hover after:content-[""] after:block after:w-0 after:h-1 after:bg-chronova-gold after:transition-all hover:after:w-full hover:transition-all hover:-translate-y-0.5'><Link to="/contact">Contact</Link></li>
                     </ul>
                 </div>
