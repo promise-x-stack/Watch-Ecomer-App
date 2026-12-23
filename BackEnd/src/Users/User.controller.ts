@@ -7,7 +7,7 @@ export class UserController{
 
     @HttpCode(HttpStatus.OK)
     @Post("/signup")
-    async createUser():Promise<object>{
+    async createUser(@Body() data:any):Promise<object>{
         return this.userService.createUser();
     }
 }
